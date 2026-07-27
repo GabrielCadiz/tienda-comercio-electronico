@@ -57,25 +57,26 @@ CREATE TABLE `compra` (
   `total` decimal(10,2) NOT NULL,
   `fecha` date NOT NULL,
   `id_producto` int(11) NOT NULL,
-  `id_cliente` int(11) NOT NULL
+  `id_cliente` int(11) NOT NULL,
+  `estado` varchar(20) NOT NULL DEFAULT 'Pendiente'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Volcado de datos para la tabla `compra`
 --
 
-INSERT INTO `compra` (`id_compra`, `cantidad`, `total`, `fecha`, `id_producto`, `id_cliente`) VALUES
-(1, 1, 650000.00, '2026-07-13', 1, 1),
-(2, 2, 37980.00, '2026-07-13', 2, 2),
-(3, 1, 45990.00, '2026-07-13', 3, 3),
-(4, 1, 18990.00, '2026-07-13', 2, 1),
-(5, 1, 650000.00, '2026-07-13', 1, 1),
-(6, 2, 91980.00, '2026-07-13', 3, 2),
-(7, 1, 18990.00, '2026-07-13', 2, 1),
-(8, 1, 45990.00, '2026-07-13', 3, 3),
-(9, 1, 18990.00, '2026-07-13', 2, 2),
-(10, 1, 650000.00, '2026-07-13', 1, 1),
-(11, 1, 650000.00, '2026-07-13', 1, 5);
+INSERT INTO `compra` (`id_compra`, `cantidad`, `total`, `fecha`, `id_producto`, `id_cliente`, `estado`) VALUES
+(1, 1, 650000.00, '2026-07-13', 1, 1, 'Pendiente'),
+(2, 2, 37980.00, '2026-07-13', 2, 2, 'Pendiente'),
+(3, 1, 45990.00, '2026-07-13', 3, 3, 'Pendiente'),
+(4, 1, 18990.00, '2026-07-13', 2, 1, 'Pendiente'),
+(5, 1, 650000.00, '2026-07-13', 1, 1, 'Pendiente'),
+(6, 2, 91980.00, '2026-07-13', 3, 2, 'Pendiente'),
+(7, 1, 18990.00, '2026-07-13', 2, 1, 'Pendiente'),
+(8, 1, 45990.00, '2026-07-13', 3, 3, 'Pendiente'),
+(9, 1, 18990.00, '2026-07-13', 2, 2, 'Pendiente'),
+(10, 1, 650000.00, '2026-07-13', 1, 1, 'Pendiente'),
+(11, 1, 650000.00, '2026-07-13', 1, 5, 'Pendiente');
 
 -- --------------------------------------------------------
 
