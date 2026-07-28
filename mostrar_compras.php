@@ -16,4 +16,5 @@ while ($fila = $resultado->fetch_assoc()) {
     echo "Cantidad: " . $fila["cantidad"] . "<br>";
     echo "Total: $" . $fila["total"] . "<br>";
     echo "Fecha: " . $fila["fecha"] . "<hr>";
+    echo "Estado: " . $fila["estado"] . "<hr>";
 }
